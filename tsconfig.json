@@ -26,6 +26,8 @@
         "howtoreadpagev2.tsx",
         "indeatiledpagev1.tsx",
         "healthsummarypage.tsx",
-        "healthoverviewpage.tsx"
+        "healthoverviewpage.tsx",
+        "sliders.tsx",
+        "components/**/*"
     ]
 }

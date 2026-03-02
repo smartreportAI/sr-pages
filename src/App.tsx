@@ -5,6 +5,8 @@ import { MedicalReport as InDetailedPageV1 } from '../indeatiledpagev1';
 import HealthSummaryPage from '../healthsummarypage';
 import HealthOverviewPage from '../healthoverviewpage';
 import { X, FileText, ChevronRight, Scaling, LayoutTemplate } from 'lucide-react';
+import SlidersPage from '../sliders';
+import DynamicCoverPage from '../components/DynamicCoverPage';
 
 export default function App() {
     const [selectedPage, setSelectedPage] = useState<string | null>(null);
@@ -53,10 +55,18 @@ export default function App() {
         {
             id: 'dynamiccover',
             title: 'Dynamic Cover Page Portal',
-            version: 'v1.0',
-            description: 'Interactive dynamic cover page hosted externally.',
-            component: <iframe src="https://fake-bugle-34644765.figma.site/" style={{ width: '100%', height: '1123px', border: 'none' }} title="Dynamic Cover Page Dashboard" />,
+            version: 'v2.0',
+            description: 'Interactive dynamic cover page with color theme configuration.',
+            component: <DynamicCoverPage />,
             color: 'from-indigo-500 to-purple-600'
+        },
+        {
+            id: 'sliders',
+            title: 'Health Gauge System',
+            version: 'v1.0',
+            description: '8 Indicator Styles with Color Zones for data representation.',
+            component: <SlidersPage />,
+            color: 'from-amber-400 to-orange-500'
         }
     ];
 
